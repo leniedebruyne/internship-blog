@@ -3,6 +3,8 @@ backend:
   name: github
   repo: leniedebruyne/internship-blog
   branch: main
+  auth_methods:
+    - token
 
 site_url: https://leniedebruyne.github.io/internship-blog/
 display_url: https://leniedebruyne.github.io/internship-blog/
