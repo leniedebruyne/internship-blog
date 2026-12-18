@@ -1,5 +1,4 @@
-/* Design tokens, inspired by the Wide Marketing identity (cream, deep teal, vivid orange,
-   serif display type, big rounded stacked sections). Change a colour here and it changes everywhere. */
+/* Design tokens inspired by the Wide Marketing identity. Change a colour here and it changes everywhere. */
 :root {
   color-scheme: light;
 
@@ -17,7 +16,7 @@
   --success: #1e7a4f;
   --highlight: #ffd9b8;
 
-  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-display: 'Roboto', Arial, sans-serif;
   --font-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
 
   --radius-s: 10px;

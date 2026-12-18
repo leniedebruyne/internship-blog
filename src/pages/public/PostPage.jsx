@@ -11,7 +11,7 @@ export default function PostPage() {
   useEffect(() => {
     if (post) document.title = `${post.title} | Internship Blog`
     return () => {
-      document.title = 'Internship Blog | Lenie De Bruyne'
+      document.title = 'Internship Blog | Lenie Debruyne'
     }
   }, [post])
 

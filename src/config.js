@@ -1,6 +1,6 @@
 // Edit the text on your homepage here. No other file needs to change.
 export const site = {
-  name: 'Lenie De Bruyne',
+  name: 'Lenie Debruyne',
   title: 'My internship blog',
   company: 'Wide Marketing',
   companyUrl: 'https://wide-marketing.be/',
