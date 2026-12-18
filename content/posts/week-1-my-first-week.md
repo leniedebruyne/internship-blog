@@ -3,8 +3,10 @@ title: My first week at Wide Marketing
 week_number: 1
 date: 2026-12-18
 description: This is an example post. Edit it in the admin, or delete it.
-published: false
+cover_image: ''
+published: true
 ---
+
 ## Welcome
 
 This is an **example post** so you can see how everything fits together.
