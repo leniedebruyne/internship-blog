@@ -1,0 +1,40 @@
+/* Design tokens, inspired by the Wide Marketing identity (cream, deep teal, vivid orange,
+   serif display type, big rounded stacked sections). Change a colour here and it changes everywhere. */
+:root {
+  color-scheme: light;
+
+  --cream: #f2f0e8;
+  --paper: #fbfaf6;
+  --teal: #175461;
+  --teal-deep: #0f3c46;
+  --orange: #f2691b;
+  --orange-strong: #cf540d; /* darker orange for buttons and text, keeps contrast readable */
+  --orange-strong-hover: #b54609;
+  --ink: #12303a;
+  --muted: #566f76;
+  --line: rgba(23, 84, 97, 0.25);
+  --danger: #b3261e;
+  --success: #1e7a4f;
+  --highlight: #ffd9b8;
+
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-body: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --radius-s: 10px;
+  --radius-m: 18px;
+  --radius-l: 28px;
+  --radius-xl: 64px;
+  --radius-pill: 999px;
+
+  --container: 1120px;
+  --narrow: 720px;
+  --overlap: 56px;
+  --ease: 180ms ease;
+}
+
+@media (max-width: 700px) {
+  :root {
+    --radius-xl: 36px;
+    --overlap: 32px;
+  }
+}

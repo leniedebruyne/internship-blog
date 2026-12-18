@@ -1,0 +1,86 @@
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--cream);
+}
+img { max-width: 100%; display: block; }
+h1, h2, h3, h4 { line-height: 1.15; margin: 0 0 0.5em; font-weight: 500; }
+p { margin: 0 0 1em; }
+a { color: inherit; }
+code { background: rgba(23, 84, 97, 0.1); padding: 0.1em 0.35em; border-radius: 6px; font-size: 0.9em; }
+
+:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; border-radius: 4px; }
+
+.display {
+  font-family: var(--font-display);
+  font-weight: 350;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  line-height: 1.08;
+}
+.container { width: min(100% - 2.5rem, var(--container)); margin-inline: auto; }
+.narrow { width: min(100% - 2.5rem, var(--narrow)); }
+.muted { color: var(--muted); font-size: 0.95rem; }
+
+/* Buttons */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+  font: inherit; font-weight: 700; font-size: 1rem; text-decoration: none; cursor: pointer;
+  padding: 0.8rem 1.4rem; border-radius: var(--radius-pill); border: 2px solid transparent;
+  transition: background var(--ease), color var(--ease), border-color var(--ease);
+}
+.btn:disabled { opacity: 0.55; cursor: not-allowed; }
+.btn--primary { background: var(--orange-strong); color: #fff; }
+.btn--primary:hover:not(:disabled) { background: var(--orange-strong-hover); }
+.btn--outline { background: transparent; color: var(--teal); border-color: var(--teal); }
+.btn--outline:hover:not(:disabled) { background: var(--teal); color: #fff; }
+.btn--ghost { background: transparent; color: var(--teal); }
+.btn--ghost:hover:not(:disabled) { background: rgba(23, 84, 97, 0.1); }
+.btn--small { padding: 0.45rem 0.9rem; font-size: 0.9rem; }
+.btn--block { width: 100%; }
+
+/* Small pieces */
+.pill {
+  display: inline-block; font-size: 0.82rem; font-weight: 500; padding: 0.15rem 0.7rem;
+  border: 1.5px solid var(--line); border-radius: var(--radius-pill); color: var(--muted); background: transparent;
+}
+.pill--week { border-color: var(--orange-strong); color: var(--orange-strong); font-weight: 700; }
+.meta { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.9rem; }
+
+.state { text-align: center; padding: 4rem 1rem; }
+.state--box { background: var(--paper); border: 2px dashed var(--line); border-radius: var(--radius-l); }
+.state--light { color: #fff; }
+.state--error { color: var(--danger); }
+.spinner {
+  display: inline-block; width: 34px; height: 34px; border-radius: 50%;
+  border: 4px solid rgba(23, 84, 97, 0.2); border-top-color: var(--orange); animation: spin 0.8s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+.section--teal .spinner { border-color: rgba(255, 255, 255, 0.25); border-top-color: var(--orange); }
+.section--teal .state { color: #fff; }
+
+.back-link { display: inline-flex; align-items: center; gap: 0.4rem; font-weight: 700; color: var(--teal); text-decoration: none; margin: 1.5rem 0 1rem; }
+.back-link:hover { color: var(--orange-strong); }
+
+/* Rich text: shared by the editor AND the public article, so what you write is what visitors see */
+.prose { font-size: 1.125rem; line-height: 1.75; }
+.prose > :first-child { margin-top: 0; }
+.prose h1, .prose h2, .prose h3 { font-family: var(--font-display); font-weight: 450; color: var(--teal); margin: 1.8em 0 0.5em; }
+.prose h1 { font-size: 2.1rem; }
+.prose h2 { font-size: 1.7rem; }
+.prose h3 { font-size: 1.35rem; }
+.prose p { margin: 0 0 1.1em; }
+.prose ul, .prose ol { padding-left: 1.4em; margin: 0 0 1.2em; }
+.prose li { margin-bottom: 0.3em; }
+.prose li p { margin: 0; }
+.prose a { color: var(--orange-strong); text-underline-offset: 3px; }
+.prose mark { background: var(--highlight); color: inherit; padding: 0.05em 0.2em; border-radius: 4px; }
+.prose img { max-width: 100%; height: auto; border-radius: var(--radius-m); margin: 1.5rem 0; }
+.prose img.ProseMirror-selectednode { outline: 3px solid var(--orange); }
+
+.pill--draft { border-color: var(--danger); color: var(--danger); font-weight: 700; }

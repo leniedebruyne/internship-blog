@@ -1,0 +1,65 @@
+# Configuration of the blog editor (Sveltia CMS) at /admin/
+backend:
+  name: github
+  repo: leniedebruyne/internship-blog
+  branch: main
+
+site_url: https://leniedebruyne.github.io/internship-blog/
+display_url: https://leniedebruyne.github.io/internship-blog/
+
+# Uploaded images are saved in the repository at public/uploads
+# and are written into your posts as /uploads/filename.jpg
+media_folder: public/uploads
+public_folder: /uploads
+
+locale: en
+
+collections:
+  - name: posts
+    label: Blog posts
+    label_singular: Blog post
+    folder: content/posts
+    create: true
+    extension: md
+    format: frontmatter
+    slug: 'week-{{fields.week_number}}-{{slug}}'
+    summary: 'Week {{week_number}}: {{title}}'
+    sortable_fields: [week_number, date, title, published]
+    fields:
+      - label: Title
+        name: title
+        widget: string
+
+      - label: Week number
+        name: week_number
+        widget: number
+        value_type: int
+        min: 1
+
+      - label: Date
+        name: date
+        widget: datetime
+        date_format: 'YYYY-MM-DD'
+        time_format: false
+        format: 'YYYY-MM-DD'
+
+      - label: Short description
+        name: description
+        widget: text
+        required: false
+        hint: Shown on the blog card on the homepage.
+
+      - label: Cover image
+        name: cover_image
+        widget: image
+        required: false
+
+      - label: Published
+        name: published
+        widget: boolean
+        default: false
+        hint: Switch on to show this post on the website. Switch off to hide it again.
+
+      - label: Content
+        name: body
+        widget: markdown
