@@ -7,7 +7,7 @@ export const site = {
   location: 'Waregem, Belgium',
   heroTitle: 'Learning how a results-driven agency grows brands',
   heroLead:
-    "I'm Lenie, a digital designer doing my internship at Wide Marketing in Waregem. Every week I write down what I worked on, what I built and what I learned.",
+    "I'm Lenie, a third-year Devine student (Digital Design & Development) doing my internship at Wide Marketing in Waregem. I design and build for the web, from UX and UI to motion and code. Every week I write down what I worked on, what I built and what I learned.",
   about: [
     {
       title: 'About me',
