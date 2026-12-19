@@ -11,7 +11,7 @@ export const site = {
   about: [
     {
       title: 'About me',
-      text: "I'm a digital designer who likes turning ideas into clean, usable interfaces. This blog is my logbook for the internship: a place to reflect on each week and to show my teachers how I'm growing.",
+      text: "I'm a third-year Devine student (Digital Design & Development). I like working across the whole process: UX, UI, motion and development. This blog is my logbook for the internship: a place to reflect on each week and to show my teachers how I'm growing.",
     },
     {
       title: 'The company',
